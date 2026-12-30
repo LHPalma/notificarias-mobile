@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Notificarias</string>
+    <string name="settings">Ajustes</string>
+    <string name="back">Voltar</string>
+    <string name="clear">Limpar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete">Apagar</string>
+    <string name="search_hint">Buscar mensagem ou pessoa</string>
+    <string name="filter_all">Todos</string>
+    <string name="tab_conversations">Conversas</string>
+    <string name="tab_others">Outros avisos</string>
+    <string name="today">Hoje</string>
+    <string name="yesterday">Ontem</string>
+    <string name="you">Você</string>
+    <string name="unnamed_conversation">Conversa sem nome</string>
+    <string name="attachment">Anexo sem texto</string>
+    <plurals name="missing_count">
+        <item quantity="one">%d sumiu</item>
+        <item quantity="other">%d sumiram</item>
+    </plurals>
+
+    <string name="access_title">Falta permitir o acesso às notificações</string>
+    <string name="access_body">Sem ele nada é guardado. O histórico fica só neste aparelho: o app não tem acesso à internet.</string>
+    <string name="access_button">Permitir acesso</string>
+    <string name="empty_ready">Tudo pronto. O que chegar a partir de agora aparece aqui.</string>
+    <string name="empty_no_access">Nada guardado ainda.</string>
+    <string name="empty_filtered">Nada encontrado com esse filtro.</string>
+
+    <string name="reason_deleted">Apagada pelo remetente</string>
+    <string name="reason_vanished">Sumiu da notificação</string>
+    <string name="reason_edited">Texto trocado pelo app</string>
+    <string name="reason_replaced">Substituída por um aviso mais novo</string>
+    <string name="reason_opened">Aberta por você</string>
+    <string name="reason_dismissed">Dispensada por você</string>
+    <string name="reason_app_cancelled">Retirada pelo app</string>
+    <string name="reason_expired">Expirou</string>
+    <string name="reason_snoozed">Adiada</string>
+    <string name="reason_other">Saiu da barra</string>
+    <string name="vanished_explanation">O app republicou a conversa sem esta mensagem. Pode ter sido apagada, mas não é uma prova.</string>
+    <string name="detail_received">Recebida: %s</string>
+    <string name="detail_removed">%1$s: %2$s</string>
+
+    <string name="delete_record">Apagar este registro</string>
+    <string name="delete_conversation_title">Apagar esta conversa do histórico?</string>
+    <string name="cannot_undo">Não dá para desfazer.</string>
+
+    <string name="keep_for">Guardar por</string>
+    <string name="keep_forever">Sempre</string>
+    <string name="keep_days">%d dias</string>
+    <string name="keep_days_title">Guardar só %d dias?</string>
+    <string name="keep_days_body">O que for mais antigo é apagado agora, sem volta.</string>
+    <string name="data">Dados</string>
+    <string name="export_warning">As exportações saem em texto puro, com tudo o que foi guardado. Cuidado com onde salva.</string>
+    <string name="export_csv">Exportar CSV</string>
+    <string name="export_failed">Não foi possível exportar</string>
+    <plurals name="export_done">
+        <item quantity="one">%d registro exportado</item>
+        <item quantity="other">%d registros exportados</item>
+    </plurals>
+    <string name="journal_note">O diário bruto guarda cada aviso como o Android entregou, separado por app. Apagar uma mensagem ou conversa não mexe nele; apagar todo o histórico, sim.</string>
+    <string name="export_journal">Exportar diário bruto</string>
+    <plurals name="export_journal_done">
+        <item quantity="one">%d arquivo exportado</item>
+        <item quantity="other">%d arquivos exportados</item>
+    </plurals>
+    <string name="delete_all">Apagar todo o histórico</string>
+    <string name="delete_all_title">Apagar todo o histórico?</string>
+    <string name="delete_all_done">Histórico apagado</string>
+    <string name="background">Segundo plano</string>
+    <string name="battery_body">Se a captura parar sozinha, deixe o Notificarias fora da economia de bateria.</string>
+    <string name="battery_button">Abrir ajustes de bateria</string>
+    <string name="saved_apps">Apps guardados</string>
+    <string name="saved_apps_empty">Os apps aparecem aqui depois da primeira notificação.</string>
+    <string name="csv_header">Horario;App;Pacote;Canal;Conversa;Remetente;Texto;Saiu em;Motivo</string>
+</resources>
